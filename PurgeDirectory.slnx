@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PurgeDirectory.vcxproj" Id="31c5c87e-1c50-464c-83a0-6a1a2985526c" />
+</Solution>
