@@ -1,0 +1,1 @@
+purgeDirectory.exe "D:\ogur\Skillbox\HH_Example\patch_For_purge" "arh*.txt" 3
